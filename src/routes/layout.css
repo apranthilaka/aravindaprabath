@@ -1,3 +1,96 @@
+@import url('https://googleapis.com');
 @import 'tailwindcss';
 @plugin '@tailwindcss/forms';
 @plugin '@tailwindcss/typography';
+
+/* timeless font  */
+
+@font-face {
+	font-family: 'Timeless Sans';
+	src: url('/fonts/TimelessSans-SansRegular.woff2') format('woff2');
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Timeless Sans';
+	src: url('/fonts/TimelessSans-SansRegularItalic.woff2') format('woff2');
+	font-weight: 400;
+	font-style: italic;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Timeless Sans';
+	src: url('/fonts/TimelessSans-SansMedium.woff2') format('woff2');
+	font-weight: 500;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Timeless Sans';
+	src: url('/fonts/TimelessSans-SansSemiBold.woff2') format('woff2');
+	font-weight: 600;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Timeless Sans';
+	src: url('/fonts/TimelessSans-SansBold.woff2') format('woff2');
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}
+
+/* --- Timeless Serif --- */
+@font-face {
+	font-family: 'Timeless Serif';
+	src: url('/fonts/TimelessSerif-SerifRegular.woff2') format('woff2');
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Timeless Serif';
+	src: url('/fonts/TimelessSerif-SerifMedium.woff2') format('woff2');
+	font-weight: 500;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Timeless Serif';
+	src: url('/fonts/TimelessSerif-SerifBold.woff2') format('woff2');
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}
+
+/* timeless font  */
+
+@theme {
+	/* Makes Figtree the default font across your entire app */
+	--font-sans: 'Figtree', ui-sans-serif, system-ui, sans-serif;
+
+	/* Or creates a `font-figtree` utility class */
+	--font-figtree: 'Figtree', sans-serif;
+
+	/* timeless font  */
+	--font-tlsans: 'Timeless Sans', ui-sans-serif, system-ui, sans-serif;
+	--font-tlserif: 'Timeless Serif', ui-serif, Georgia, serif;
+	/* timeless font  */
+}
+
+@utility no-scrollbar {
+	/* Hide scrollbar for Chrome, Safari and Opera */
+	&::-webkit-scrollbar {
+		display: none;
+	}
+	/* Hide scrollbar for IE, Edge and Firefox */
+	-ms-overflow-style: none;
+	scrollbar-width: none;
+}
