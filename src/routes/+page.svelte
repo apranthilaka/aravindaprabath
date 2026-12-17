@@ -18,7 +18,8 @@
 			<div>
 				<div class="font-tlserif text-3xl">Hey, I'm Aravinda</div>
 			</div>
-			<div class=" font-tlsans">Designer, Developer, Solopreneur and photography enthusiast.</div>
+			<!-- <div class=" font-tlsans">Designer, Developer, Solopreneur and photography enthusiast.</div> -->
+			<div class="text-center">Welcome to my island of ideas in this vast digital ocean.</div>
 		</div>
 		<!-- logo  -->
 
