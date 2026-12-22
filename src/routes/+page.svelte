@@ -9,50 +9,50 @@
 </script>
 
 <div
-	class="hide-scrollbar flex h-full flex-1 items-start justify-center overflow-y-auto bg-cover bg-center bg-no-repeat text-center md:items-center md:justify-center md:pb-0"
+	class="hide-scrollbar flex h-full flex-1 items-center justify-center overflow-y-auto bg-cover bg-center bg-no-repeat md:pb-0"
 >
 	{#if animationState}
 		<div
 			in:fly={{ y: 20, duration: 800 }}
 			id="myDiv"
-			class="flex h-max w-full shrink-0 flex-col items-center justify-start p-5 md:w-140 md:justify-center lg:items-center"
+			class="flex h-max w-full shrink-0 flex-col items-start justify-start p-5 md:w-150"
 		>
 			<!-- logo  -->
-			<div class="mb-5 flex h-auto w-full flex-col text-center">
+			<div class=" mb-5 flex h-auto w-full flex-col">
 				<div>
 					<div class="font-timelesssans text-xl font-semibold">Hey, I'm Aravinda</div>
 				</div>
-				<div class="  dark:text-orange-600">Product Designer & Developer [UI/UX]</div>
+				<div class=" italic">Product, Brand & Graphic Designer</div>
+				<!-- <div class=" italic">Product • Brand • Graphic Designer</div> -->
 			</div>
 			<!-- logo  -->
 
 			<!-- Intro  -->
-			<div class="mb-8 w-full">
+			<div class=" mb-10 flex w-full flex-col justify-start gap-5">
 				<div class="">
-					I design and develop digital products people actually enjoy using. Currently available for
-					remote full-time roles and contract collaborations with companies and startups.
+					Designing purposeful design systems, user interfaces, visual identities, and brand assets
+					for modern products and growing teams. Currently available for remote freelance, full-time
+					or contract collaborations.
+				</div>
+				<div>
+					<a
+						href="https://dribbble.com/aravinda"
+						target="_blank"
+						rel="noopener noreferrer"
+						class="rounded-md border bg-neutral-950 px-4 py-2 text-[14px] text-white"
+					>
+						Dribbble Portfolio
+					</a>
 				</div>
 			</div>
 			<!-- Intro  -->
-
 			<!-- main links  -->
-			<div
-				class=" grid h-auto w-full grid-cols-[repeat(auto-fit,minmax(300px,1fr))] gap-3 md:grid-cols-[repeat(auto-fit,minmax(150px,1fr))]"
-			>
-				<a
-					href="https://dribbble.com/aravinda"
-					target="_blank"
-					rel="noopener noreferrer"
-					class="flex h-fit min-h-[36px] w-full items-center justify-center rounded-md bg-neutral-100 px-3 text-sm hover:border-neutral-600 hover:font-semibold dark:border-neutral-600 dark:hover:border-neutral-400 hover:dark:text-zinc-200"
-				>
-					Dribbble
-				</a>
-
+			<div class=" flex h-auto w-full flex-row justify-start gap-5">
 				<a
 					href="https://www.linkedin.com/in/aravindaprabath/"
 					target="_blank"
 					rel="noopener noreferrer"
-					class="flex h-fit min-h-[36px] w-full items-center justify-center rounded-md border border-neutral-400 px-3 text-sm hover:border-neutral-600 hover:font-semibold dark:border-neutral-600 dark:hover:border-neutral-400 hover:dark:text-zinc-200"
+					class="flex items-center justify-center text-[15px] text-neutral-950 hover:underline"
 				>
 					LinkedIn
 				</a>
@@ -61,20 +61,21 @@
 					href="mailto:apranthilaka@gmail.com,apranthilaka@outlook.com"
 					target="_blank"
 					rel="noopener noreferrer"
-					class="flex h-fit min-h-[36px] w-full items-center justify-center rounded-md border border-neutral-400 px-3 text-sm hover:border-neutral-600 hover:font-semibold dark:border-neutral-600 dark:hover:border-neutral-400 hover:dark:text-zinc-200"
+					class="flex items-center justify-center text-[15px] text-neutral-950 hover:underline"
+				>
+					Twitter/X
+				</a>
+
+				<a
+					href="mailto:apranthilaka@gmail.com,apranthilaka@outlook.com"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="flex items-center justify-center text-[15px] text-neutral-950 hover:underline"
 				>
 					Get in contact
 				</a>
 			</div>
 			<!-- main links   -->
-
-			<a
-				target="_blank"
-				href="https://casestudies.apranthilaka.workers.dev/"
-				class=" mt-3 flex h-fit min-h-[36px] w-full items-center justify-center rounded-md border border-neutral-400 px-3 text-sm hover:border-neutral-600 hover:font-semibold dark:border-neutral-600 dark:hover:border-neutral-400 hover:dark:text-zinc-200"
-			>
-				2027 Case Studies [Work In Progress]
-			</a>
 		</div>
 	{/if}
 </div>
