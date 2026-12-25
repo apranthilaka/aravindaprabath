@@ -37,14 +37,14 @@
 					for modern products and growing teams. Currently available for remote freelance, full-time
 					or contract collaborations.
 				</div>
-				<div>
+				<div class="flex flex-row flex-wrap">
 					<a
 						href="https://dribbble.com/aravinda"
 						target="_blank"
 						rel="noopener noreferrer"
-						class="rounded-md border bg-neutral-950 px-4 py-2 text-[14px] text-white"
+						class="w-auto rounded-md border bg-neutral-950 px-4 py-2 text-[14px] text-white"
 					>
-						Visuals
+						Dribbble Portfolio
 					</a>
 					<a
 						href="https://casestudies.apranthilaka.workers.dev/"
@@ -52,7 +52,7 @@
 						rel="noopener noreferrer"
 						class="rounded-md border bg-neutral-950 px-4 py-2 text-[14px] text-white"
 					>
-						Cases (...updating)
+						Case Studies (...updating)
 					</a>
 					<a
 						href="https://monkworkstudio.com/"
@@ -60,7 +60,7 @@
 						rel="noopener noreferrer"
 						class="rounded-md border bg-neutral-950 px-4 py-2 text-[14px] text-white"
 					>
-						Studio (...updating)
+						Design Studio (...updating)
 					</a>
 				</div>
 			</div>
