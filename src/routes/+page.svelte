@@ -20,6 +20,9 @@
 			<!-- logo  -->
 			<div class=" mb-5 flex h-auto w-full flex-col">
 				<div>
+					<img src="/lib/assets/images/logo-markes.jpg" alt="" />
+				</div>
+				<div>
 					<div class="font-timelesssans text-xl font-semibold">Hey, I'm Aravinda</div>
 				</div>
 				<div class=" italic">Product, Brand & Graphic Designer</div>
@@ -41,13 +44,38 @@
 						rel="noopener noreferrer"
 						class="rounded-md border bg-neutral-950 px-4 py-2 text-[14px] text-white"
 					>
-						Dribbble Portfolio
+						Dribbble Visuals
+					</a>
+					<a
+						href="https://casestudies.apranthilaka.workers.dev/"
+						target="_blank"
+						rel="noopener noreferrer"
+						class="rounded-md border bg-neutral-950 px-4 py-2 text-[14px] text-white"
+					>
+						Case Studies (Updating...)
+					</a>
+					<a
+						href="https://monkworkstudio.com/"
+						target="_blank"
+						rel="noopener noreferrer"
+						class="rounded-md border bg-neutral-950 px-4 py-2 text-[14px] text-white"
+					>
+						Photography (Updating...)
 					</a>
 				</div>
 			</div>
 			<!-- Intro  -->
 			<!-- main links  -->
 			<div class=" flex h-auto w-full flex-row justify-start gap-5">
+				<a
+					href="mailto:apranthilaka@gmail.com,apranthilaka@outlook.com"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="flex items-center justify-center text-[15px] text-neutral-950 hover:underline"
+				>
+					Get in contact
+				</a>
+
 				<a
 					href="https://www.linkedin.com/in/aravindaprabath/"
 					target="_blank"
@@ -67,12 +95,12 @@
 				</a>
 
 				<a
-					href="mailto:apranthilaka@gmail.com,apranthilaka@outlook.com"
+					href="https://unsplash.com/@aravindaprabath"
 					target="_blank"
 					rel="noopener noreferrer"
 					class="flex items-center justify-center text-[15px] text-neutral-950 hover:underline"
 				>
-					Get in contact
+					Unsplash
 				</a>
 			</div>
 			<!-- main links   -->
