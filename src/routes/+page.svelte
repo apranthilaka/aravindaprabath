@@ -54,14 +54,14 @@
 					>
 						Case Studies (...updating)
 					</a>
-					<a
+					<!-- <a
 						href="https://monkworkstudio.com/"
 						target="_blank"
 						rel="noopener noreferrer"
 						class="rounded-md border bg-neutral-950 px-4 py-2 text-[14px] text-white"
 					>
 						Design Studio (...updating)
-					</a>
+					</a> -->
 				</div>
 			</div>
 			<!-- Intro  -->
