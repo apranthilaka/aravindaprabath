@@ -93,15 +93,6 @@
 				>
 					Twitter/X
 				</a>
-
-				<a
-					href="https://unsplash.com/@aravindaprabath"
-					target="_blank"
-					rel="noopener noreferrer"
-					class="flex items-center justify-center text-[15px] text-neutral-950 hover:underline"
-				>
-					Unsplash
-				</a>
 			</div>
 			<!-- main links   -->
 		</div>
