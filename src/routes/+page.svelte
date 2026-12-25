@@ -86,12 +86,28 @@
 				</a>
 
 				<a
-					href="mailto:apranthilaka@gmail.com,apranthilaka@outlook.com"
+					href="https://www.linkedin.com/in/aravindaprabath/"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="flex items-center justify-center text-[15px] text-neutral-950 hover:underline"
+				>
+					LinkedIn
+				</a>
+				<a
+					href="https://x.com/aravinda_work"
 					target="_blank"
 					rel="noopener noreferrer"
 					class="flex items-center justify-center text-[15px] text-neutral-950 hover:underline"
 				>
 					Twitter/X
+				</a>
+				<a
+					href="https://unsplash.com/@aravindaprabath"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="flex items-center justify-center text-[15px] text-neutral-950 hover:underline"
+				>
+					Unsplash
 				</a>
 			</div>
 			<!-- main links   -->
