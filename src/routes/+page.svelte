@@ -52,7 +52,7 @@
 						rel="noopener noreferrer"
 						class="rounded-md border bg-neutral-950 px-4 py-2 text-[14px] text-white"
 					>
-						Cases (Updating...)
+						Cases (...updating)
 					</a>
 					<a
 						href="https://monkworkstudio.com/"
@@ -60,7 +60,7 @@
 						rel="noopener noreferrer"
 						class="rounded-md border bg-neutral-950 px-4 py-2 text-[14px] text-white"
 					>
-						Studio (Updating...)
+						Studio (...updating)
 					</a>
 				</div>
 			</div>
